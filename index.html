@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fortnite</title>
+
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+  <nav class="menu">
+    <a href="#seccion-historia">Historia</a>
+    <a href="#seccion-fotos">Fotos</a>
+    <a href="#seccion-modos">Modos</a>
+    <a href="#seccion-basico">Lo básico</a>
+    <a href="#seccion-rarezas">Rarezas</a>
+    <a href="#seccion-encuesta">Encuesta</a>
+  </nav>
+
+  <header>
+    <h1>FORTNITE</h1>
+    <p>Un juego donde 100 jugadores caen a una isla y solo uno gana la partida.</p>
+    <button id="boton-tema" class="btn btn-warning">Tema claro</button>
+  </header>
+
+  <div class="container">
+
+    <h2 id="seccion-historia">¿Qué es Fortnite?</h2>
+    <div class="tarjeta">
+      <p>Fortnite es un videojuego creado por la empresa Epic Games. Su modo más famoso, Battle Royale, salió el 26 de septiembre de 2017 y es gratis.</p>
+      <p>Lo que lo hace diferente es que se pueden recoger materiales (madera, piedra y metal) para construir paredes, rampas y techos durante la partida.</p>
+      <p>Se puede jugar en computador, PlayStation, Xbox, Nintendo Switch y celulares.</p>
+    </div>
+
+    <h2>Datos curiosos</h2>
+    <div class="row">
+      <div class="col-12 col-md-4">
+        <div class="tarjeta">
+          <h3>paVos</h3>
+          <p>Es la moneda del juego. Sirve para comprar trajes, bailes y el pase de batalla.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="tarjeta">
+          <h3>Cero Construcción</h3>
+          <p>Desde 2022 existe un modo en el que se juega sin construir.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="tarjeta">
+          <h3>Mundial 2019</h3>
+          <p>Se jugó en Nueva York. Bugha ganó la categoría individual y un premio de 3 millones de dólares.</p>
+        </div>
+      </div>
+    </div>
+
+    <h2 id="seccion-fotos">Fortnite en imágenes</h2>
+    <div class="row">
+      <div class="col-12 col-md-4">
+        <div class="tarjeta">
+          <img class="foto" src="https://commons.wikimedia.org/wiki/Special:FilePath/Fortnite_Booth_at_E3_2018.jpeg?width=600" alt="Estand de Fortnite en la feria E3 2018.">
+          <p>Estand de Fortnite en la feria E3 2018.</p>
+          <a href="https://commons.wikimedia.org/wiki/File:Fortnite_Booth_at_E3_2018.jpeg" target="_blank">Autor y licencia</a>
+        </div>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="tarjeta">
+          <img class="foto" src="https://commons.wikimedia.org/wiki/Special:FilePath/Durrr_Burger_Fortnite_at_E3_2018.jpg?width=600" alt="Durrr Burger, la hamburguesa del juego, en E3 2018.">
+          <p>Durrr Burger, la hamburguesa del juego, en E3 2018.</p>
+          <a href="https://commons.wikimedia.org/wiki/File:Durrr_Burger_Fortnite_at_E3_2018.jpg" target="_blank">Autor y licencia</a>
+        </div>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="tarjeta">
+          <img class="foto" src="https://commons.wikimedia.org/wiki/Special:FilePath/Fortnite_Pro-Am_stadium_at_E3_2018_3.jpg?width=600" alt="Estadio del torneo Pro-Am de Fortnite en E3 2018.">
+          <p>Estadio del torneo Pro-Am de Fortnite en E3 2018.</p>
+          <a href="https://commons.wikimedia.org/wiki/File:Fortnite_Pro-Am_stadium_at_E3_2018_3.jpg" target="_blank">Autor y licencia</a>
+        </div>
+      </div>
+    </div>
+
+    <h2 id="seccion-modos">Modos de juego</h2>
+    <div class="row" id="modos"></div>
+
+    <h2 id="seccion-basico">Lo básico del juego</h2>
+    <div class="tarjeta">
+      <ul>
+        <li>Se cae desde el autobús de batalla.</li>
+        <li>Hay que recoger armas y materiales.</li>
+        <li>La tormenta cierra el mapa poco a poco.</li>
+        <li>Más información en <a href="https://www.fortnite.com" target="_blank">fortnite.com</a></li>
+      </ul>
+    </div>
+
+    <h2 id="seccion-rarezas">Rarezas de las armas</h2>
+    <p>El color de un arma indica qué tan buena es.</p>
+    <div class="table-responsive">
+      <table class="table table-bordered text-center">
+        <thead>
+          <tr>
+            <th>Nivel</th>
+            <th>Rareza</th>
+            <th>Color</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Común</td>
+            <td class="color-gris">Gris</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Poco común</td>
+            <td class="color-verde">Verde</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Raro</td>
+            <td class="color-azul">Azul</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>Épico</td>
+            <td class="color-morado">Morado</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>Legendario</td>
+            <td class="color-naranja">Naranja</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="seccion-encuesta">Encuesta de jugadores</h2>
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-8">
+        <form id="formulario" class="tarjeta">
+
+          <div class="form-group">
+            <label for="usuario">Nombre de usuario</label>
+            <input type="text" id="usuario" class="form-control campo-encuesta" placeholder="Ej: Juan123">
+          </div>
+
+          <div class="form-group">
+            <label for="arma">Arma favorita</label>
+            <select id="arma" class="form-control campo-encuesta">
+              <option value="">Elige una</option>
+              <option value="Escopeta">Escopeta</option>
+              <option value="Rifle de asalto">Rifle de asalto</option>
+              <option value="Francotirador">Francotirador</option>
+              <option value="Pistola">Pistola</option>
+              <option value="Pico">Pico</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="temporada">Temporada favorita</label>
+            <input type="text" id="temporada" class="form-control campo-encuesta" placeholder="Ej: Capítulo 2 Temporada 3">
+          </div>
+
+          <div class="form-group">
+            <label for="porque">¿Por qué?</label>
+            <textarea id="porque" class="form-control campo-encuesta" rows="3"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-warning">Enviar</button>
+          <button type="button" id="boton-borrar" class="btn btn-danger">Borrar respuestas</button>
+          <p id="mensaje"></p>
+        </form>
+      </div>
+    </div>
+
+    <h2>Respuestas guardadas (<span class="total">0</span>)</h2>
+    <div class="row" id="lista"></div>
+
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
