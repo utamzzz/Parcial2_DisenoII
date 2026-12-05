@@ -7,17 +7,25 @@
 
   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
 
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body>
 
-  <nav class="menu">
-    <a href="#seccion-historia">Historia</a>
-    <a href="#seccion-fotos">Fotos</a>
-    <a href="#seccion-modos">Modos</a>
-    <a href="#seccion-basico">Lo básico</a>
-    <a href="#seccion-rarezas">Rarezas</a>
-    <a href="#seccion-encuesta">Encuesta</a>
+  <nav class="navbar navbar-expand-md navbar-dark sticky-top">
+    <a class="navbar-brand" href="#">Fortnite</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu-principal" aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menú">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu-principal">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item"><a class="nav-link" href="#seccion-historia">Historia</a></li>
+        <li class="nav-item"><a class="nav-link" href="#seccion-fotos">Fotos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#seccion-modos">Modos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#seccion-basico">Lo básico</a></li>
+        <li class="nav-item"><a class="nav-link" href="#seccion-rarezas">Rarezas</a></li>
+        <li class="nav-item"><a class="nav-link" href="#seccion-encuesta">Encuesta</a></li>
+      </ul>
+    </div>
   </nav>
 
   <header>
@@ -58,28 +66,43 @@
     </div>
 
     <h2 id="seccion-fotos">Fortnite en imágenes</h2>
-    <div class="row">
-      <div class="col-12 col-md-4">
-        <div class="tarjeta">
-          <img class="foto" src="https://commons.wikimedia.org/wiki/Special:FilePath/Fortnite_Booth_at_E3_2018.jpeg?width=600" alt="Estand de Fortnite en la feria E3 2018.">
-          <p>Estand de Fortnite en la feria E3 2018.</p>
-          <a href="https://commons.wikimedia.org/wiki/File:Fortnite_Booth_at_E3_2018.jpeg" target="_blank">Autor y licencia</a>
+  
+    <div id="carrusel" class="carousel slide" data-ride="carousel">
+      <ol class="carousel-indicators">
+        <li data-target="#carrusel" data-slide-to="0" class="active"></li>
+        <li data-target="#carrusel" data-slide-to="1"></li>
+        <li data-target="#carrusel" data-slide-to="2"></li>
+      </ol>
+
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img class="d-block w-100 foto-carrusel" src="https://commons.wikimedia.org/wiki/Special:FilePath/Fortnite_Booth_at_E3_2018.jpeg?width=900" alt="Estand de Fortnite en la feria E3 2018.">
+          <div class="carousel-caption">
+            <p>Estand de Fortnite en la feria E3 2018. <a href="https://commons.wikimedia.org/wiki/File:Fortnite_Booth_at_E3_2018.jpeg" target="_blank">Autor y licencia</a></p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img class="d-block w-100 foto-carrusel" src="https://commons.wikimedia.org/wiki/Special:FilePath/Durrr_Burger_Fortnite_at_E3_2018.jpg?width=900" alt="Durrr Burger, la hamburguesa del juego, en E3 2018.">
+          <div class="carousel-caption">
+            <p>Durrr Burger, la hamburguesa del juego, en E3 2018. <a href="https://commons.wikimedia.org/wiki/File:Durrr_Burger_Fortnite_at_E3_2018.jpg" target="_blank">Autor y licencia</a></p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img class="d-block w-100 foto-carrusel" src="https://commons.wikimedia.org/wiki/Special:FilePath/Fortnite_Pro-Am_stadium_at_E3_2018_3.jpg?width=900" alt="Estadio del torneo Pro-Am de Fortnite en E3 2018.">
+          <div class="carousel-caption">
+            <p>Estadio del torneo Pro-Am de Fortnite en E3 2018. <a href="https://commons.wikimedia.org/wiki/File:Fortnite_Pro-Am_stadium_at_E3_2018_3.jpg" target="_blank">Autor y licencia</a></p>
+          </div>
         </div>
       </div>
-      <div class="col-12 col-md-4">
-        <div class="tarjeta">
-          <img class="foto" src="https://commons.wikimedia.org/wiki/Special:FilePath/Durrr_Burger_Fortnite_at_E3_2018.jpg?width=600" alt="Durrr Burger, la hamburguesa del juego, en E3 2018.">
-          <p>Durrr Burger, la hamburguesa del juego, en E3 2018.</p>
-          <a href="https://commons.wikimedia.org/wiki/File:Durrr_Burger_Fortnite_at_E3_2018.jpg" target="_blank">Autor y licencia</a>
-        </div>
-      </div>
-      <div class="col-12 col-md-4">
-        <div class="tarjeta">
-          <img class="foto" src="https://commons.wikimedia.org/wiki/Special:FilePath/Fortnite_Pro-Am_stadium_at_E3_2018_3.jpg?width=600" alt="Estadio del torneo Pro-Am de Fortnite en E3 2018.">
-          <p>Estadio del torneo Pro-Am de Fortnite en E3 2018.</p>
-          <a href="https://commons.wikimedia.org/wiki/File:Fortnite_Pro-Am_stadium_at_E3_2018_3.jpg" target="_blank">Autor y licencia</a>
-        </div>
-      </div>
+
+      <a class="carousel-control-prev" href="#carrusel" role="button" data-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="sr-only">Anterior</span>
+      </a>
+      <a class="carousel-control-next" href="#carrusel" role="button" data-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="sr-only">Siguiente</span>
+      </a>
     </div>
 
     <h2 id="seccion-modos">Modos de juego</h2>
@@ -169,16 +192,41 @@
           </div>
 
           <button type="submit" class="btn btn-warning">Enviar</button>
-          <button type="button" id="boton-borrar" class="btn btn-danger">Borrar respuestas</button>
+          <button type="button" id="boton-borrar" class="btn btn-danger" data-toggle="modal" data-target="#modal-borrar">Borrar respuestas</button>
           <p id="mensaje"></p>
         </form>
       </div>
     </div>
 
-    <h2>Respuestas guardadas (<span class="total">0</span>)</h2>
+    <h2>Respuestas guardadas (<span class="total badge badge-warning">0</span>)</h2>
     <div class="row" id="lista"></div>
 
   </div>
+
+
+  <div class="modal fade" id="modal-borrar" tabindex="-1" role="dialog" aria-labelledby="titulo-modal" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="titulo-modal">Borrar respuestas</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          ¿Seguro que quieres borrar todas las respuestas?
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">Cancelar</button>
+          <button type="button" id="boton-confirmar" class="btn btn-danger" data-dismiss="modal">Sí, borrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
 
   <script src="./script.js"></script>
 </body>

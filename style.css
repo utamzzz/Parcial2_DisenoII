@@ -1,79 +1,161 @@
-.tema-claro .menu a {
-    color: #35e0ff;
+body {
+  background-color: #1b1464;
+  color: white;
+  font-size: 18px;
+}
+
+header {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+h1 {
+  color: #ffd43b;
+  font-size: 64px;
+}
+
+h2 {
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+
+a {
+  color: #35e0ff;
+}
+
+footer {
+  text-align: center;
+  margin-top: 50px;
+  padding: 20px;
+  border-top: 1px solid #4631c9;
+}
+
+.tarjeta {
+  background-color: #241a7a;
+  border: 2px solid #4631c9;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.tarjeta h3 {
+  color: #ffd43b;
+  font-size: 24px;
+}
+
+#mensaje {
+  margin-top: 15px;
+  margin-bottom: 0;
+}
+
+.tema-claro {
+  background-color: #f4f1ff;
+  color: #1b1464;
+}
+
+.tema-claro .tarjeta {
+  background-color: white;
+  border-color: #7a2bd6;
+}
+
+.tema-claro a {
+  color: #7a2bd6;
+}
+
+.navbar {
+background-color: #120d45;
+}
+
+.navbar-nav .nav-link {
+font-weight: bold;
+}
+
+header {
+background: linear-gradient(#4631c9, #1b1464);
+}
+
+.tema-claro header {
+background: linear-gradient(#cfc4ff, #f4f1ff);
+}
+
+.tema-claro h1 {
+color: #7a2bd6;
+}
+
+.tema-claro .tarjeta h3 {
+color: #7a2bd6;
+}
+
+.tarjeta-modo {
+height: calc(100% - 20px);
+transition: transform 0.3s;
+}
+
+.tarjeta-modo:hover {
+transform: translateY(-8px);
+}
+
+.table {
+color: inherit;
+}
+
+.color-gris,
+.color-verde,
+.color-azul,
+.color-morado,
+.color-naranja {
+color: white;
+font-weight: bold;
+}
+
+.color-gris { background-color: #6c757d; }
+.color-verde { background-color: #2b8a3e; }
+.color-azul { background-color: #1c6ed5; }
+.color-morado { background-color: #7a2bd6; }
+.color-naranja { background-color: #c45c00; }
+
+h2 {
+scroll-margin-top: 80px;
+}
+
+.foto-carrusel {
+height: 350px;
+object-fit: cover;
+border-radius: 8px;
+}
+
+.carousel-caption {
+background-color: rgba(0, 0, 0, 0.65);
+border-radius: 8px;
+bottom: 10px;
+padding: 6px 10px;
+}
+
+.carousel-caption p {
+margin: 0;
+font-size: 15px;
+}
+
+.modal-content {
+color: #1b1464;
+}
+
+@media screen and (max-width: 600px) {
+  h1 {
+    font-size: 40px;
   }
-  
+
   header {
-    background: linear-gradient(#4631c9, #1b1464);
+    padding: 30px 10px;
   }
-  
-  .tema-claro header {
-    background: linear-gradient(#cfc4ff, #f4f1ff);
-  }
-  
-  .tema-claro h1 {
-    color: #7a2bd6;
-  }
-  
-  .tema-claro .tarjeta h3 {
-    color: #7a2bd6;
-  }
-  
-  .tarjeta-modo {
-    height: calc(100% - 20px);
-    transition: transform 0.3s;
-  }
-  
-  .tarjeta-modo:hover {
-    transform: translateY(-8px);
-  }
-  
-  .table {
-    color: inherit;
-  }
-  
-  .color-gris,
-  .color-verde,
-  .color-azul,
-  .color-morado,
-  .color-naranja {
-    color: white;
-    font-weight: bold;
-  }
-  
-  .color-gris { background-color: #6c757d; }
-  .color-verde { background-color: #2b8a3e; }
-  .color-azul { background-color: #1c6ed5; }
-  .color-morado { background-color: #7a2bd6; }
-  .color-naranja { background-color: #c45c00; }
-  
-  h2 {
-    scroll-margin-top: 80px;
-  }
-  
-  .foto {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
-    border-radius: 8px;
-    margin-bottom: 10px;
-  }
-  
-  @media screen and (max-width: 600px) {
-      h1 {
-        font-size: 40px;
-      }
-    
-      header {
-        padding: 30px 10px;
-      }
-  
-      .menu {
-        padding: 10px 5px;
-      }
-  
-      .menu a {
-        margin: 0 3px;
-        font-size: 13px;
-      }
-    }
-  
+}
+
+@media screen and (max-width: 600px) {
+.foto-carrusel {
+  height: 220px;
+}
+
+.carousel-caption p {
+  font-size: 12px;
+}
+}
